@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Teams Link Converter for Gmail",
+  "version": "1.1",
+  "description": "Automatically converts Google Calendar Teams redirect links to direct msteams:// links.",
+  "content_scripts": [
+    {
+      "matches": [
+        "*://mail.google.com/*",
+        "*://calendar.google.com/*"
+      ],
+      "all_frames": true,
+      "js": ["content.js"]
+    }
+  ]
+}
